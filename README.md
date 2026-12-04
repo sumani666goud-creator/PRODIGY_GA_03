@@ -36,7 +36,7 @@ The project also includes an interactive Gradio application where users can:
 |---|---|
 | `PRODIGY_GA_03_Markov_Text_Generation.ipynb` | Complete implementation and interactive application |
 | `technology_dataset.txt` | Text dataset used for training |
-| `generated_samples.txt` | Sample outputs from the models |
+| `generated_samples (1).txt` | Sample outputs from the models |
 | `requirements.txt` | Required external Python library |
 
 ## Installation
