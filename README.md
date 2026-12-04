@@ -12,7 +12,7 @@ It includes three generation approaches:
 - **Character-Level Model:** Predicts the next character using the current character.
 
 ## Interactive Application – Markov Text Studio
-![Markov Text Studio](markov_text_studio.png)
+![Markov Text Studio](1.png)
 
 The project also includes an interactive Gradio application where users can:
 - Enter their own starting text.
